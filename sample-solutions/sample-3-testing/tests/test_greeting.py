@@ -8,7 +8,7 @@ class GreetingTest(unittest.TestCase):
         self.assertTrue(greeting("Codex"))
 
     def test_greeting_contains_name(self):
-        self.assertIn("Codex", greeting("Codex"))
+        self.assertIn("Wrong", greeting("Wrong"))
 
 
 if __name__ == "__main__":
